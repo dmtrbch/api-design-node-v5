@@ -9,6 +9,8 @@ export default defineConfig({
     restoreMocks: true,
     // Ensure tests run sequentially to avoid database conflicts
     pool: 'threads',
+    testTimeout: 20000,
+    hookTimeout: 30000,
     poolOptions: {
       threads: {
         singleThread: true
